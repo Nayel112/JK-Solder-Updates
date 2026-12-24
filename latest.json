@@ -1,16 +1,16 @@
 {
   "firmware": {
-    "version": "3.20.0",
-    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/firmware/JK_Gold-v3.20.0.bin",
-    "sha256": "289e49a42c7752c53aee2dda055d58d9bbd0e6fe9380e8de6ede95b62efe877d",
-    "size": 108708,
-    "notes": "USB-C update support, firmware version in Settings"
+    "version": "3.20.1",
+    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/firmware/JK_Gold-v3.20.1.bin",
+    "sha256": "e1a5fb1cb6ed34ae9a7685ecd13498124c39bd9b363c5a41f4c22aab5fbba1a3",
+    "size": 108760,
+    "notes": "About footer in Settings: NR Technology"
   },
   "app": {
-    "version": "1.2.2",
-    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/app/JK_Solder-1.2.2.exe",
-    "sha256": "bd89c2a39894a2d5fb02c71e2188478f0ecf9993c70a401cdd59d693bfed72f8",
-    "size": 66576278,
-    "notes": "Fixes the restart error after an update; accepts plain folder paths"
+    "version": "1.2.3",
+    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/app/JK_Solder-1.2.3.exe",
+    "sha256": "0162b83429103be8dcbc4d41850fec7208fa80019a3442b813b2f6e1a07b2877",
+    "size": 66574767,
+    "notes": "About box: developer NR Technology, software and firmware versions"
   }
 }
