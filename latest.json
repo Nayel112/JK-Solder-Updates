@@ -1,10 +1,10 @@
 {
   "firmware": {
-    "version": "3.20.3",
-    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/firmware/JK_Gold-v3.20.3.bin",
-    "sha256": "095f8adeca1be65f3d28ec6f474b514f9d4218daafe0ed453982db2c9cf73526",
-    "size": 109272,
-    "notes": "Settings > About: NR Technology"
+    "version": "3.20.4",
+    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/firmware/JK_Gold-v3.20.4.bin",
+    "sha256": "56b826a399b58667f0787d7e53a760f2372df8927f8f2f12ce4854c68ea25973",
+    "size": 109240,
+    "notes": "About screen: JK Gold Soldering station"
   },
   "app": {
     "version": "1.2.5",
