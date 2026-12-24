@@ -1,16 +1,16 @@
 {
   "firmware": {
-    "version": "3.20.1",
-    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/firmware/JK_Gold-v3.20.1.bin",
-    "sha256": "e1a5fb1cb6ed34ae9a7685ecd13498124c39bd9b363c5a41f4c22aab5fbba1a3",
-    "size": 108760,
-    "notes": "About footer in Settings: NR Technology"
+    "version": "3.20.2",
+    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/firmware/JK_Gold-v3.20.2.bin",
+    "sha256": "d9a9b1b80f0f94ffe63d7a08a2b996a06fd780b977f6109f62f3685653432333",
+    "size": 108792,
+    "notes": "Restarts cleanly after a USB update"
   },
   "app": {
-    "version": "1.2.3",
-    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/app/JK_Solder-1.2.3.exe",
-    "sha256": "0162b83429103be8dcbc4d41850fec7208fa80019a3442b813b2f6e1a07b2877",
-    "size": 66574767,
-    "notes": "About box: developer NR Technology, software and firmware versions"
+    "version": "1.2.4",
+    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/app/JK_Solder-1.2.4.exe",
+    "sha256": "f04e7f12c182aeb7d6ffe563d7934efb365c8d7fb85f4f0202cf40f5251b4d77",
+    "size": 66577045,
+    "notes": "Fixes USB firmware update (write block size), no freeze if the station does not answer"
   }
 }

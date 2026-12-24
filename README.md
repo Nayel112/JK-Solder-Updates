@@ -5,7 +5,7 @@ The app reads `latest.json` from this repository and offers new versions automat
 
 | | Version | File |
 |---|---|---|
-| JK Solder app | 1.2.3 | [app/JK_Solder-1.2.3.exe](app/JK_Solder-1.2.3.exe) |
-| Station firmware | 3.20.1 | [firmware/JK_Gold-v3.20.1.bin](firmware/JK_Gold-v3.20.1.bin) |
+| JK Solder app | 1.2.4 | [app/JK_Solder-1.2.4.exe](app/JK_Solder-1.2.4.exe) |
+| Station firmware | 3.20.2 | [firmware/JK_Gold-v3.20.2.bin](firmware/JK_Gold-v3.20.2.bin) |
 
 Firmware: JK Gold Station (GPL-3.0).
