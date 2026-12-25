@@ -7,10 +7,10 @@
     "notes": "Settings menu without the firmware version line"
   },
   "app": {
-    "version": "1.3.1",
-    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/app/JK_Gold-1.3.1.exe",
-    "sha256": "a7fe3a4439cf1273c6edfc3cce96129c5a0c9983050450fa5cd9b1bb208f868b",
-    "size": 66580182,
-    "notes": "Updates copy-protected stations (keeps settings and profiles)"
+    "version": "1.3.2",
+    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/app/JK_Gold-1.3.2.exe",
+    "sha256": "d9bdaa9fdf0e1a37a9fd125ad0dc6b9efec5ac0984d1008083cdc618900a9ffb",
+    "size": 66579925,
+    "notes": "Fixes updating copy-protected stations"
   }
 }
