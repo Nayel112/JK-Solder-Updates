@@ -1,16 +1,16 @@
 {
   "firmware": {
-    "version": "3.20.4",
-    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/firmware/JK_Gold-v3.20.4.bin",
-    "sha256": "56b826a399b58667f0787d7e53a760f2372df8927f8f2f12ce4854c68ea25973",
-    "size": 109240,
-    "notes": "About screen: JK Gold Soldering station"
+    "version": "3.20.5",
+    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/firmware/JK_Gold-v3.20.5.bin",
+    "sha256": "7218450795d0c6249330db8cc2b2390f7a6135964c211f3e99b78d70eaf5594d",
+    "size": 109252,
+    "notes": "USB name: JK Gold"
   },
   "app": {
-    "version": "1.2.5",
-    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/app/JK_Solder-1.2.5.exe",
-    "sha256": "528c0014a95e2037b829ff0fc564a5b2c009927de417d147275d73b95de33f3c",
-    "size": 66577128,
-    "notes": "Update starts right after the check; server address hidden"
+    "version": "1.3.0",
+    "url": "https://raw.githubusercontent.com/Nayel112/JK-Solder-Updates/main/app/JK_Gold-1.3.0.exe",
+    "sha256": "9a6759ada9d3967dc5e40c3ddb7b1e1ecfeb4fd4a32608b77fda0ba50c8dda3c",
+    "size": 66577874,
+    "notes": "New name: JK Gold"
   }
 }
