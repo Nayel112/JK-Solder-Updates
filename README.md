@@ -5,7 +5,7 @@ The app reads `latest.json` from this repository and offers new versions automat
 
 | | Version | File |
 |---|---|---|
-| JK Gold app | 1.3.0 | [app/JK_Gold-1.3.0.exe](app/JK_Gold-1.3.0.exe) |
-| Station firmware | 3.20.5 | [firmware/JK_Gold-v3.20.5.bin](firmware/JK_Gold-v3.20.5.bin) |
+| JK Gold app | 1.3.1 | [app/JK_Gold-1.3.1.exe](app/JK_Gold-1.3.1.exe) |
+| Station firmware | 3.20.6 | [firmware/JK_Gold-v3.20.6.bin](firmware/JK_Gold-v3.20.6.bin) |
 
 Firmware: JK Gold Station (GPL-3.0).
